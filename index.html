@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Free Model Only Contest — Websim Models</title>
+
+  <!-- Import map for any future CDN libs (kept minimal) -->
+  <script type="importmap">
+  {
+    "imports": {
+      "nanoid": "https://cdn.jsdelivr.net/npm/nanoid@4.0.0/index.js"
+    }
+  }
+  </script>
+
+  <!-- Fonts (Noto Sans as requested) -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container" id="app">
+    <header class="header">
+      <h1>Free Model Only Contest — Websim Models</h1>
+      <p class="subtitle">Green = allowed (free Websim models). Orange = non-free / limited. You may use up to 10% non-free models — we'll show counts and a declared non-free model below.</p>
+    </header>
+
+    <section class="controls">
+      <div class="stats" id="stats">
+        <!-- populated by JS -->
+      </div>
+      <div class="declaration">
+        <label for="use-nonfree">Declare using a non-free model? (counts towards ≤10%)</label>
+        <select id="use-nonfree">
+          <option value="none">None</option>
+          <option value="one">Use 1 non-free model (example)</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="model-grid" class="model-grid" aria-live="polite">
+      <!-- model cards populated by JS -->
+    </section>
+
+    <section class="footer-info" id="declaration-area">
+      <!-- If a non-free model is used, we list it here with URL & version -->
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+

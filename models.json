@@ -1,0 +1,75 @@
+[
+  {
+    "name": "Websim Car (v1)",
+    "description": "Low-poly vehicle model from Websim free collection.",
+    "allowed": true,
+    "version": "1.0",
+    "type": "Vehicle",
+    "licenseLabel": "Websim Free"
+  },
+  {
+    "name": "Websim Tree (Oak)",
+    "description": "Optimized tree asset suitable for environments.",
+    "allowed": true,
+    "version": "1.2",
+    "type": "Environment",
+    "licenseLabel": "Websim Free"
+  },
+  {
+    "name": "Websim Bench",
+    "description": "Park bench prop — free Websim model.",
+    "allowed": true,
+    "version": "1.0",
+    "type": "Prop",
+    "licenseLabel": "Websim Free"
+  },
+  {
+    "name": "Websim Character (Base)",
+    "description": "Base character mesh from Websim free set.",
+    "allowed": true,
+    "version": "0.9",
+    "type": "Character",
+    "licenseLabel": "Websim Free"
+  },
+  {
+    "name": "Websim Lamp",
+    "description": "Small lamp prop.",
+    "allowed": true,
+    "version": "1.0",
+    "type": "Prop",
+    "licenseLabel": "Websim Free"
+  },
+  {
+    "name": "ThirdParty Fancy Decal",
+    "description": "Example third-party decal (non-free / limited).",
+    "allowed": false,
+    "version": "2.3",
+    "type": "Texture",
+    "licenseLabel": "Pro"
+  },
+  {
+    "name": "Websim Rock Pack",
+    "description": "Set of rocks and pebbles.",
+    "allowed": true,
+    "version": "1.4",
+    "type": "Environment",
+    "licenseLabel": "Websim Free"
+  },
+  {
+    "name": "ThirdParty Advanced Shader",
+    "description": "Advanced shader asset (non-free).",
+    "allowed": false,
+    "version": "0.7",
+    "type": "Shader",
+    "licenseLabel": "Commercial"
+  },
+  {
+    "name": "Websim Window",
+    "description": "Simple window prop.",
+    "allowed": true,
+    "version": "1.0",
+    "type": "Prop",
+    "licenseLabel": "Websim Free"
+  }
+]
+
